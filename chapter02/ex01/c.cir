@@ -1,0 +1,23 @@
+* Exercise 2.1.c.
+.param Rval = 1
+
+V1 A 0 DC 5
+
+R1 A B {Rval}
+R2 B 0 {2*Rval}
+
+R3 B C {Rval}
+R4 C 0 {2*Rval}
+
+R5 C D {Rval}
+R6 D 0 {2*Rval}
+
+R7 D E {Rval}
+R8 E 0 {Rval}
+
+.control
+op
+let Req = V(A) / abs(i(V1))
+print Req
+.endc
+.end
