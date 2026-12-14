@@ -1,0 +1,25 @@
+
+.param v_s = 1
+.param v_a = {v_s / 6}
+.param v_b = {2 * v_s}
+
+VS A 0 DC {v_s}
+RS A 0 1G
+
+V1 C B DC {6 * v_a}
+V2 C 0 DC {v_b}
+R1 B 0 1G
+
+V3 D E DC {3 * v_a}
+V4 E F DC {2 * v_a}
+V5 F 0 DC {v_a}
+R2 D 0 1G
+
+.control
+op
+print v(A)
+print v(B)
+print v(D)
+.endc
+.end
+
