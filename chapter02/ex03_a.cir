@@ -1,0 +1,14 @@
+* Exercise 2.3.a.
+
+V1 A 0 DC 1
+
+R1 A B 5
+R2 B 0 10
+R3 B 0 10
+
+.control
+op
+let Req = V(A) / abs(i(V1))
+print Req
+.endc
+.end

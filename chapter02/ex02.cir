@@ -1,3 +1,4 @@
+* Exercise 2.2.
 
 .param v_s = 1
 .param v_a = {v_s / 6}

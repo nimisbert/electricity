@@ -7,7 +7,10 @@ ex01:
 	$(NG) -b ./ex01_b.cir
 	$(NG) -b ./ex01_c.cir
 
-# TODO
 ex02:
 	$(NG) -b ./ex02.cir
 
+ex03:
+	$(NG) -b ./ex03_a.cir
+	$(NG) -b ./ex03_b.cir
+	$(NG) -b ./ex03_c.cir
