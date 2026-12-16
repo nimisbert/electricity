@@ -1,0 +1,11 @@
+* Exercise 2.4.c
+
+V1 A 0 DC=30
+R1 A B 10k
+R2 B 0 20k
+
+.control
+op
+print V(B)
+.endc
+.end

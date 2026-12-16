@@ -1,0 +1,10 @@
+* Exercise 2.4.a.
+
+I1 A 0 DC=3
+R1 A 0 2
+
+.control
+op
+print V(A)
+.endc
+.end

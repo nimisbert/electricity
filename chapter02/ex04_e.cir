@@ -1,0 +1,13 @@
+* Exercise 2.4.e.
+
+V1 A 0 DC=30
+R1 A B 10k
+R2 B 0 20k
+R3 B 0 20k
+
+.probe alli
+.control
+op
+print i(R3)
+.endc
+.end

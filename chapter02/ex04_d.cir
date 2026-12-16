@@ -1,0 +1,14 @@
+* Exercise 2.4.d.
+
+I1 A 0 DC=1u
+R1 A 0 2M
+
+* Approx. short circuit.
+R2 A 0 1n
+
+.probe alli
+.control
+op
+print i(R2)
+.endc
+.end

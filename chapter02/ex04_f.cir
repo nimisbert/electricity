@@ -1,0 +1,12 @@
+* Exercise 2.4.f.
+
+I1 A 0 DC=1u
+R1 A 0 2M
+R2 A 0 2M
+
+.probe alli
+.control
+op
+print i(R2)
+.endc
+.end

@@ -14,3 +14,12 @@ ex03:
 	$(NG) -b ./ex03_a.cir
 	$(NG) -b ./ex03_b.cir
 	$(NG) -b ./ex03_c.cir
+	$(NG) -b ./ex03_d.cir
+
+ex04:
+	$(NG) -b ./ex04_a.cir
+	$(NG) -b ./ex04_b.cir
+	$(NG) -b ./ex04_c.cir
+	$(NG) -b ./ex04_d.cir
+	$(NG) -b ./ex04_e.cir
+	$(NG) -b ./ex04_f.cir
