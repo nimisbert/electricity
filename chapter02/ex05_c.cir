@@ -1,0 +1,12 @@
+* Exercise 2.5.c.
+
+V1 A 0 DC=1
+R1 A 0 2
+R2 A B 1
+R3 B 0 1
+
+.control
+op
+print V(A) / abs(i(V1))
+.endc
+.end
