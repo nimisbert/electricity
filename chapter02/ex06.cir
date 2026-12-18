@@ -1,0 +1,12 @@
+* Exercise 2.6.
+
+V1 A 0 DC=5
+R1 A 0 150k
+R2 A 0 750k
+
+.probe alli
+.control
+op
+print i(V1)
+.endc
+.end

@@ -23,10 +23,13 @@ ex04:
 	$(NG) -b ./ex04_d.cir
 	$(NG) -b ./ex04_e.cir
 	$(NG) -b ./ex04_f.cir
-	
+
 ex05:
 	$(NG) -b ./ex05_a.cir
 	$(NG) -b ./ex05_b.cir
 	$(NG) -b ./ex05_c.cir
 	$(NG) -b ./ex05_d.cir
 	$(NG) -b ./ex05_e.cir
+
+ex06:
+	$(NG) -b ./ex06.cir
