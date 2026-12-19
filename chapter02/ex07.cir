@@ -1,0 +1,15 @@
+* Exercise 2.7.
+
+VO A 0 DC=6
+R1 A B 100
+R2 B 0 25
+R3 B 0 50
+
+.probe alli
+.control
+op
+print (V(B)-V(A))*i(R1)
+print V(B)*i(R2)
+print V(B)*i(R3)	
+.endc
+.end
