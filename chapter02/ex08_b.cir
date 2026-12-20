@@ -1,0 +1,14 @@
+* Exercise 2.8.b.
+
+I1 A 0 DC=0
+
+* Avoid singular matrix
+R1 A B 1G
+
+V1 B 0 DC=5
+
+.control
+dc I1 -10 10 1
+asciiplot V(B)
+.endc
+.end

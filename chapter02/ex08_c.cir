@@ -1,0 +1,12 @@
+* Exercise 2.8.c.
+
+R1 A B 5
+V1 B 0 DC=2
+
+I1 0 A DC=0
+
+.control
+dc I1 -2 2 0.2
+asciiplot V(A)
+.endc
+.end
