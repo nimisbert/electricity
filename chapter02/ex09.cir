@@ -1,0 +1,23 @@
+* Exercise 2.9.
+
+V1 A 0 DC=5
+
+RA A 0 1
+RB A B 1
+RC B C 1
+RE C 0 1
+RD B C 1
+
+.probe alli
+.control
+op
+* P = UI = RII with R = 1, in this example.
+let PA = i(RA) * i(RA)
+let PB = i(RB) * i(RB)
+let PC = i(RC) * i(RC)
+let PE = i(RE) * i(RE)
+let PD = i(RD) * i(RD)
+print {PA+PB+PC+PD+PE}
+print {V(A) * i(V1)}
+.endc
+.end

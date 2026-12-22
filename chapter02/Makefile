@@ -43,3 +43,6 @@ ex08:
 	$(NG) -b ./ex08_c.cir
 	$(NG) -b ./ex08_d.cir
 	$(NG) -b ./ex08_e.cir
+
+ex09:
+	$(NG) -b ./ex09.cir
