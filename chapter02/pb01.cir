@@ -1,0 +1,17 @@
+* Problem 2.1.
+
+VBATT1 A 0 DC=1.5
+RBATT1 A B 0.5
+
+VBATT2 C B DC=1.5
+RBATT2 C D 0.5
+
+RLOAD  D 0 5
+
+.probe alli
+.control
+op
+print i(RLOAD)
+print V(D)
+.endc
+.end
