@@ -52,3 +52,6 @@ ex10:
 
 pb01:
 	$(NG) -b ./pb01.cir
+
+pb02:
+	$(NG) -b ./pb02.cir
