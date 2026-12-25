@@ -1,0 +1,26 @@
+* Problem 2.3.
+
+.param Rval = 1
+        
+R1  G A {Rval}
+R2  G B {Rval}
+R3  G C {Rval}
+R4  G D {Rval}
+R5  G E {Rval}
+R6  G F {Rval}
+
+R7  B C {Rval}
+R8  C D {Rval}
+R9  D A {Rval}
+R10 A E {Rval}
+R11 E F {Rval}
+R12 F B {Rval}
+
+V1  A B DC=1
+
+.probe alli
+.control
+op
+print (V(B) - V(A)) / i(V1)
+.endc
+.end

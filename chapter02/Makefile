@@ -55,3 +55,6 @@ pb01:
 
 pb02:
 	$(NG) -b ./pb02.cir
+
+pb03:
+	$(NG) -b ./pb03.cir
